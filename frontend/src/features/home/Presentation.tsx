@@ -9,9 +9,7 @@ export function Team() {
       <h2 id="team-title" className="text-xl font-semibold">
         Equipo desarrollador
       </h2>
-      <p className="mt-2 text-slate-700">
-        Créditos de autoría pendientes de confirmación.
-      </p>
+      <p className="mt-2 text-slate-700">Cristóbal Cayuqueo</p>
     </section>
   );
 }

@@ -5,8 +5,8 @@
 - Fase actual: Fase 5 — Inicio, Guía, pulido y QA.
 - Estado: Parcialmente completada. Staging público operativo en Render con PostgreSQL en Supabase. Lanzamiento pendiente.
 - Última actualización: 2026-11-28.
-- Última tarea completada: registrar la prueba manual del acceso restringido a Superposición y las funciones del propietario en Render.
-- Próxima tarea pendiente: completar los créditos, verificar el respaldo programado y registrar el alcance de la aceptación en Render.
+- Última tarea completada: publicar los créditos de Cristóbal Cayuqueo en el inicio público y privado del código de `develop`.
+- Próxima tarea pendiente: verificar el respaldo programado y registrar el alcance de la aceptación en Render.
 - Aprobación para avanzar: Fase 5 autorizada. Publicación pendiente de verificación y aprobación.
 
 Los identificadores de las listas corresponden al checklist maestro §5.2.
@@ -122,7 +122,7 @@ GitHub Actions verificó el arranque con Docker Compose desde un checkout limpio
 ## Fase 5 — Inicio, Guía, pulido y QA
 
 - [x] F5-01 · Construir presentación pública y privada de SRC.
-- [ ] F5-02 · Incorporar equipo desarrollador.
+- [x] F5-02 · Incorporar equipo desarrollador.
 - [x] F5-03 · Finalizar barra lateral y layout adaptable.
 - [x] F5-04 · Construir Guía / Cómo usar.
 - [x] F5-05 · Unificar estilos y estados visuales.
@@ -137,7 +137,7 @@ GitHub Actions verificó el arranque con Docker Compose desde un checkout limpio
 | ID | Estado | Evidencia |
 |---|---|---|
 | CA5-01 | Verificado localmente | SRC visible en Inicio público y privado. |
-| CA5-02 | Verificado | La sección Equipo desarrollador aparece en el Inicio público y privado. Quedan por confirmar los integrantes (F5-02). |
+| CA5-02 | Verificado | Chromium mostró a Cristóbal Cayuqueo en Equipo desarrollador en el Inicio público y privado. |
 | CA5-03 | Verificado | Playwright verifica Inicio, Salas y Ajustes en ese orden. |
 | CA5-04 | Verificado | La guía queda al final y se puede abrir por teclado. |
 | CA5-05 | Verificado | Guía con captura de referencia y explicación de edición, confirmación y análisis. |
@@ -163,7 +163,6 @@ GitHub Actions verificó el arranque con Docker Compose desde un checkout limpio
 
 - El daemon local de Docker no está disponible para esta sesión. GitHub Actions ya verificó el arranque en contenedores.
 - Hay una cuenta funcional en el entorno alojado según el usuario. Queda por comprobar la entrega de correo a los demás participantes.
-- Créditos del equipo pendientes de confirmación.
 
 ## Dependencias pendientes
 

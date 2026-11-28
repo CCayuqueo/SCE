@@ -459,3 +459,7 @@ El usuario informó que la superposición de horarios funcionó correctamente en
 ## 2026-11-28 — Fase 5 — Permisos de Superposición y propietario en Render
 
 El usuario confirmó el acceso restringido a Superposición y el funcionamiento de las acciones del propietario en Render. La evidencia corresponde a una prueba manual informada por el usuario. Quedan por registrar los participantes de la aceptación, los créditos del equipo y la ejecución y restauración del respaldo programado.
+
+## 2026-11-28 — Fase 5 — Créditos del equipo desarrollador
+
+Se añadió a Cristóbal Cayuqueo, sin foto, en la sección compartida por el Inicio público y privado y en el README. Pasaron lint, formato, dos pruebas de Vitest y compilación. Chromium verificó ambas pantallas con el frontend compilado y respuestas de sesión simuladas. F5-02 queda completada.

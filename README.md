@@ -175,4 +175,4 @@ Los [resultados y datos de prueba](docs/testing.md) describen lo que ya se verif
 - [Arquitectura](docs/architecture.md), [base de datos](docs/database.md), [API](docs/api.md), [reglas de negocio](docs/business-rules.md) y [cambios](CHANGELOG.md).
 - [Plan maestro](SRC_Plan_Maestro_Desarrollo_V1.md), [bitácora](docs/DEVELOPMENT_LOG.md), [estado](docs/DEVELOPMENT_PROGRESS.md) y [decisiones técnicas](docs/TECHNICAL_DECISIONS.md).
 
-**Equipo desarrollador:** composición pendiente de confirmación.
+**Equipo desarrollador** · Cristóbal Cayuqueo
