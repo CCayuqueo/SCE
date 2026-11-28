@@ -5,8 +5,8 @@
 - Fase actual: Fase 5 — Inicio, Guía, pulido y QA.
 - Estado: Parcialmente completada. Staging público operativo en Render con PostgreSQL en Supabase. Lanzamiento pendiente.
 - Última actualización: 2026-11-28.
-- Última tarea completada: registrar la confirmación del usuario de que la superposición funcionó en su prueba manual en Render.
-- Próxima tarea pendiente: confirmar el alcance de la prueba con varias cuentas y registrar los permisos por rol en Render. Completar créditos y recuperación.
+- Última tarea completada: registrar la prueba manual del acceso restringido a Superposición y las funciones del propietario en Render.
+- Próxima tarea pendiente: completar los créditos, verificar el respaldo programado y registrar el alcance de la aceptación en Render.
 - Aprobación para avanzar: Fase 5 autorizada. Publicación pendiente de verificación y aprobación.
 
 Los identificadores de las listas corresponden al checklist maestro §5.2.
@@ -142,7 +142,7 @@ GitHub Actions verificó el arranque con Docker Compose desde un checkout limpio
 | CA5-04 | Verificado | La guía queda al final y se puede abrir por teclado. |
 | CA5-05 | Verificado | Guía con captura de referencia y explicación de edición, confirmación y análisis. |
 | CA5-06 | Verificado | Chrome y Firefox también pasaron en staging efímero. Edge pasó por HTTPS local. |
-| CA5-07 | Verificado | El flujo de tres cuentas pasó en los tres navegadores en local y se repitió en Chrome y Firefox sobre Docker y HTTPS en CI. El usuario confirmó que la superposición funciona en Render. |
+| CA5-07 | Verificado | El flujo de tres cuentas pasó en los tres navegadores en local y se repitió en Chrome y Firefox sobre Docker y HTTPS en CI. En Render, el usuario verificó la superposición, el acceso restringido y las funciones del propietario. |
 | CA5-08 | Verificado | npm y pip-audit sin hallazgos. Trivy reportó cero vulnerabilidades críticas en las tres imágenes en la [ejecución 45728893992](https://github.com/CCayuqueo/SCE/actions/runs/45728893992). |
 | CA5-09 | Verificado en staging | Render redirige HTTP a HTTPS y envía HSTS. El frontend público y la disponibilidad de PostgreSQL responden por HTTPS. |
 | CA5-10 | Verificado | Documentación de operación, despliegue y recuperación, y unidades para el respaldo diario. |
@@ -171,7 +171,7 @@ GitHub Actions verificó el arranque con Docker Compose desde un checkout limpio
 
 ## Pruebas pendientes
 
-- Registro y acceso de las cuentas adicionales, flujo de salas y horarios con usuarios reales, y activación y restauración del respaldo programado.
+- Documentar el alcance del flujo probado en Render y verificar la activación y restauración del respaldo programado.
 
 ## Próximos pasos
 

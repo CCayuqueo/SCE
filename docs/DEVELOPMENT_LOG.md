@@ -455,3 +455,7 @@ El usuario confirmó que creó una cuenta funcional en la plataforma. La evidenc
 ## 2026-11-28 — Fase 5 — Superposición en Render
 
 El usuario informó que la superposición de horarios funcionó correctamente en su prueba manual. Queda por documentar cuántas cuentas participaron y la comprobación de acceso con el rol de miembro regular.
+
+## 2026-11-28 — Fase 5 — Permisos de Superposición y propietario en Render
+
+El usuario confirmó el acceso restringido a Superposición y el funcionamiento de las acciones del propietario en Render. La evidencia corresponde a una prueba manual informada por el usuario. Quedan por registrar los participantes de la aceptación, los créditos del equipo y la ejecución y restauración del respaldo programado.

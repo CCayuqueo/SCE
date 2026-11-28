@@ -76,7 +76,7 @@ a `/login`.
 
 ## Pendiente de lanzamiento
 
-El usuario confirmó que cuenta con una cuenta funcional y que la superposición
-funcionó en su prueba en Render. Quedan por documentar el alcance de la prueba
-con varias cuentas y el acceso por rol, y por verificar la restauración del
-respaldo programado de la base alojada.
+El usuario confirmó que cuenta con una cuenta funcional y que en Render
+funcionaron la superposición, su acceso restringido y las acciones del
+propietario. Quedan por documentar los participantes y por verificar la
+restauración del respaldo programado de la base alojada.
