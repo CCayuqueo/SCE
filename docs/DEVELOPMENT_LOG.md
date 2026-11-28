@@ -451,3 +451,7 @@ Staging alojado operativo. Quedan por verificar el registro por correo y el inic
 ## 2026-11-28 — Fase 5 — Primera cuenta funcional en staging
 
 El usuario confirmó que creó una cuenta funcional en la plataforma. La evidencia corresponde a su prueba manual en Render. Quedan pendientes el registro de los demás participantes, la aceptación del flujo en una sala, los créditos y el ensayo de restauración del respaldo programado.
+
+## 2026-11-28 — Fase 5 — Superposición en Render
+
+El usuario informó que la superposición de horarios funcionó correctamente en su prueba manual. Queda por documentar cuántas cuentas participaron y la comprobación de acceso con el rol de miembro regular.
