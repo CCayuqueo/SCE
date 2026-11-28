@@ -4,9 +4,9 @@
 
 - Fase actual: Fase 5 — Inicio, Guía, pulido y QA.
 - Estado: Parcialmente completada. Staging público operativo en Render con PostgreSQL en Supabase. Lanzamiento pendiente.
-- Última actualización: 2026-11-25.
-- Última tarea completada: Verificar el frontend público, HTTPS y la disponibilidad de PostgreSQL en el servicio de Render.
-- Próxima tarea pendiente: verificar Supabase Auth con un correo real. Completar créditos, recuperación y aceptación con usuarios reales.
+- Última actualización: 2026-11-28.
+- Última tarea completada: registrar la confirmación del usuario de que ya tiene una cuenta funcional en Render.
+- Próxima tarea pendiente: probar el flujo en una sala con varias cuentas. Completar créditos y recuperación.
 - Aprobación para avanzar: Fase 5 autorizada. Publicación pendiente de verificación y aprobación.
 
 Los identificadores de las listas corresponden al checklist maestro §5.2.
@@ -162,7 +162,7 @@ GitHub Actions verificó el arranque con Docker Compose desde un checkout limpio
 ## Problemas pendientes
 
 - El daemon local de Docker no está disponible para esta sesión. GitHub Actions ya verificó el arranque en contenedores.
-- Queda por verificar la confirmación por correo y el inicio de sesión contra Supabase Auth alojado.
+- Hay una cuenta funcional en el entorno alojado según el usuario. Queda por comprobar la entrega de correo a los demás participantes.
 - Créditos del equipo pendientes de confirmación.
 
 ## Dependencias pendientes
@@ -171,8 +171,8 @@ GitHub Actions verificó el arranque con Docker Compose desde un checkout limpio
 
 ## Pruebas pendientes
 
-- Registro, confirmación de correo, inicio de sesión, activación y restauración del respaldo programado, y aceptación con usuarios reales.
+- Registro y acceso de las cuentas adicionales, flujo de salas y horarios con usuarios reales, y activación y restauración del respaldo programado.
 
 ## Próximos pasos
 
-- Verificar el registro por correo en staging, ensayar el respaldo de Supabase y registrar la aceptación antes de publicar.
+- Registrar la aceptación con varias cuentas en el entorno alojado y ensayar el respaldo de Supabase antes de publicar.

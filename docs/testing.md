@@ -76,5 +76,6 @@ a `/login`.
 
 ## Pendiente de lanzamiento
 
-Quedan por verificar el flujo de correo de Supabase Auth, el respaldo programado
-de la base alojada y la aceptación con usuarios reales.
+El usuario confirmó que cuenta con una cuenta funcional en el entorno alojado.
+Quedan por verificar el acceso de los demás participantes, el flujo completo en
+una sala y la restauración del respaldo programado de la base alojada.

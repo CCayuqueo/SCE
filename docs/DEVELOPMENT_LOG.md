@@ -447,3 +447,7 @@ El usuario confirmó que Render muestra `CCayuqueo/SCE`. El servicio alojado que
 ### Estado y próximo paso
 
 Staging alojado operativo. Quedan por verificar el registro por correo y el inicio de sesión en Supabase Auth, el respaldo programado y su restauración, la aceptación con usuarios reales y los créditos del equipo.
+
+## 2026-11-28 — Fase 5 — Primera cuenta funcional en staging
+
+El usuario confirmó que creó una cuenta funcional en la plataforma. La evidencia corresponde a su prueba manual en Render. Quedan pendientes el registro de los demás participantes, la aceptación del flujo en una sala, los créditos y el ensayo de restauración del respaldo programado.
